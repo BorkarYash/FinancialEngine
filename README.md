@@ -19,3 +19,5 @@ This engine solves this by utilizing SQL `FOR UPDATE` row-level locks, coupled w
 @Lock(LockModeType.PESSIMISTIC_WRITE)
 @Query("SELECT a FROM Account a WHERE a.accountId = :accountId")
 Account findByIdForUpdate(@Param("accountId") String accountId);
+### 🧪 API Verification Result
+![Successful Transfer Proof](api-success.png)
